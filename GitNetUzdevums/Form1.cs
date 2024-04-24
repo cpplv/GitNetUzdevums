@@ -77,5 +77,40 @@ namespace WindowsFormsApplication_15
                 x += step;
             }
         }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            double m = 30; //mērogs
+            int xc = pictureBox1.Width / 2;   // centra koordinātes
+            int yc = pictureBox1.Height / 2;
+            int xe, ye;     // punktu "ekrāna" koordinātes
+            double x, y;   // punktu "matemātiskās" koordinātes
+            double step = 0.005;    // solis
+            Graphics G = pictureBox1.CreateGraphics();
+            G.Clear(System.Drawing.Color.White);
+            Pen myPen = new Pen(Color.Silver);
+            G.DrawLine(myPen, 5, yc, 3 * xc - 9, yc);   // asis
+            G.DrawLine(myPen, xc, 5, xc, 3 * yc - 9);
+            myPen = new Pen(Color.Black);
+            x = -Math.PI;
+            // funkcijas grafika konstruēšanas cikls
+            while (x < Math.PI)
+            {
+                try   // ja funkcija kādā punktā neeksistē 
+                {
+                    y = x * x; // Funkcijas formula!!!
+                    xe = (int)(xc-m + m * x);
+                    ye = (int)(yc-m - m * y);
+                    G.DrawEllipse(myPen, xe, ye, 1, 1);
+                }
+                catch { }
+                x += step;
+            }
+        }
     }
-}
+    }
