@@ -77,5 +77,43 @@ namespace WindowsFormsApplication_15
                 x += step;
             }
         }
+
+        private void groupBox2_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            double scale = 70; //
+            int centerX = pictureBox1.Width / 2;
+            int centerY = pictureBox1.Height / 2;
+            double step = 0.005;
+
+            using (Graphics g = pictureBox1.CreateGraphics())
+            {
+                g.Clear(Color.White);
+
+                using (Pen axisPen = new Pen(Color.Silver))
+                {
+                    g.DrawLine(axisPen, 10, centerY, pictureBox1.Width - 10, centerY); // x
+                    g.DrawLine(axisPen, centerX, 10, centerX, pictureBox1.Height - 10); // y
+                }
+
+                using (Pen graphPen = new Pen(Color.Black))
+                {
+                    for (double x = -Math.PI; x < Math.PI; x += step)
+                    {
+                        if (x == 0) continue; 
+
+                        double y = 1 / x;
+                        int screenX = (int)(centerX + scale * x);
+                        int screenY = (int)(centerY - scale * y);
+
+                        g.DrawEllipse(graphPen, screenX, screenY, 1, 1);
+                    }
+                }
+            }
+        }
     }
 }
