@@ -68,7 +68,44 @@ namespace WindowsFormsApplication_15
             {
                 try   // ja funkcija kādā punktā neeksistē 
                 {
-                    y = x * x; // Funkcijas formula!!!
+                    y = x * x;
+                    xe = (int)(xc + m * x);
+                    ye = (int)(yc - m * y);
+                    G.DrawEllipse(myPen, xe, ye, 1, 1);
+                }
+                catch { }
+                x += step;
+            }
+        }
+
+        private void groupBox2_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            double m = 30;
+            int xc = pictureBox1.Width / 2;
+            int yc = pictureBox1.Height / 2;
+            int xe, ye;
+            double x, y;
+            double step = 0.01;
+            Graphics G = pictureBox1.CreateGraphics();
+            G.Clear(System.Drawing.Color.White);
+            Pen myPen = new Pen(Color.Silver);
+
+            G.DrawLine(myPen, 10, yc, 2 * xc - 10, yc);
+            G.DrawLine(myPen, xc, 10, xc, 2 * yc - 10);
+
+            myPen = new Pen(Color.Blue, 2);
+            x = -2 * Math.PI;
+
+            while (x < 2 * Math.PI)
+            {
+                try
+                {
+                    y = Math.Sin(x);
                     xe = (int)(xc + m * x);
                     ye = (int)(yc - m * y);
                     G.DrawEllipse(myPen, xe, ye, 1, 1);
