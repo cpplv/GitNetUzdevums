@@ -94,8 +94,9 @@
             this.ButtonKRadionovs.Name = "ButtonKRadionovs";
             this.ButtonKRadionovs.Size = new System.Drawing.Size(124, 23);
             this.ButtonKRadionovs.TabIndex = 0;
-            this.ButtonKRadionovs.Text = "y=(x * x)/(x-3)+1";
+            this.ButtonKRadionovs.Text = "y=(x * x)/(x-3)+2";
             this.ButtonKRadionovs.UseVisualStyleBackColor = true;
+            this.ButtonKRadionovs.Click += new System.EventHandler(this.ButtonKRadionovs_Click);
             // 
             // Form1
             // 
