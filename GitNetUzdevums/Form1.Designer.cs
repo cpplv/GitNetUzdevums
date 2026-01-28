@@ -32,8 +32,11 @@
             this.button1 = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.GroupBoxDStecka = new System.Windows.Forms.GroupBox();
+            this.ButtonDStecka = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.groupBox1.SuspendLayout();
+            this.GroupBoxDStecka.SuspendLayout();
             this.SuspendLayout();
             // 
             // pictureBox1
@@ -75,17 +78,39 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Andrejs Liepiņš";
             // 
+            // GroupBoxDStecka
+            // 
+            this.GroupBoxDStecka.Controls.Add(this.ButtonDStecka);
+            this.GroupBoxDStecka.Location = new System.Drawing.Point(268, 158);
+            this.GroupBoxDStecka.Name = "GroupBoxDStecka";
+            this.GroupBoxDStecka.Size = new System.Drawing.Size(200, 100);
+            this.GroupBoxDStecka.TabIndex = 4;
+            this.GroupBoxDStecka.TabStop = false;
+            this.GroupBoxDStecka.Text = "Diāna Stecka";
+            // 
+            // ButtonDStecka
+            // 
+            this.ButtonDStecka.Location = new System.Drawing.Point(73, 47);
+            this.ButtonDStecka.Name = "ButtonDStecka";
+            this.ButtonDStecka.Size = new System.Drawing.Size(75, 23);
+            this.ButtonDStecka.TabIndex = 0;
+            this.ButtonDStecka.Text = "y*y+x*x=4";
+            this.ButtonDStecka.UseVisualStyleBackColor = true;
+            this.ButtonDStecka.Click += new System.EventHandler(this.ButtonDStecka_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1016, 415);
+            this.Controls.Add(this.GroupBoxDStecka);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.pictureBox1);
             this.Name = "Form1";
             this.Text = "Funkciju grafiki";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.groupBox1.ResumeLayout(false);
+            this.GroupBoxDStecka.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -96,6 +121,8 @@
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Button button2;
         private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.GroupBox GroupBoxDStecka;
+        private System.Windows.Forms.Button ButtonDStecka;
     }
 }
 
