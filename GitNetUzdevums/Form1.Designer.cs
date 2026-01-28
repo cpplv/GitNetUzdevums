@@ -32,8 +32,11 @@
             this.button1 = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.GroupBoxKRadionovs = new System.Windows.Forms.GroupBox();
+            this.ButtonKRadionovs = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.groupBox1.SuspendLayout();
+            this.GroupBoxKRadionovs.SuspendLayout();
             this.SuspendLayout();
             // 
             // pictureBox1
@@ -75,17 +78,38 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Andrejs Liepiņš";
             // 
+            // GroupBoxKRadionovs
+            // 
+            this.GroupBoxKRadionovs.Controls.Add(this.ButtonKRadionovs);
+            this.GroupBoxKRadionovs.Location = new System.Drawing.Point(12, 123);
+            this.GroupBoxKRadionovs.Name = "GroupBoxKRadionovs";
+            this.GroupBoxKRadionovs.Size = new System.Drawing.Size(200, 100);
+            this.GroupBoxKRadionovs.TabIndex = 4;
+            this.GroupBoxKRadionovs.TabStop = false;
+            this.GroupBoxKRadionovs.Text = "Konstantins Radionovs";
+            // 
+            // ButtonKRadionovs
+            // 
+            this.ButtonKRadionovs.Location = new System.Drawing.Point(16, 40);
+            this.ButtonKRadionovs.Name = "ButtonKRadionovs";
+            this.ButtonKRadionovs.Size = new System.Drawing.Size(124, 23);
+            this.ButtonKRadionovs.TabIndex = 0;
+            this.ButtonKRadionovs.Text = "y=(x * x)/(x-3)+1";
+            this.ButtonKRadionovs.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1016, 415);
+            this.Controls.Add(this.GroupBoxKRadionovs);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.pictureBox1);
             this.Name = "Form1";
             this.Text = "Funkciju grafiki";
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.groupBox1.ResumeLayout(false);
+            this.GroupBoxKRadionovs.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -96,6 +120,8 @@
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Button button2;
         private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.GroupBox GroupBoxKRadionovs;
+        private System.Windows.Forms.Button ButtonKRadionovs;
     }
 }
 
