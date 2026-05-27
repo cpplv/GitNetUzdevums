@@ -77,5 +77,82 @@ namespace WindowsFormsApplication_15
                 x += step;
             }
         }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            double m = 1;
+            int xc = pictureBox1.Width / 2;
+            int yc = pictureBox1.Height / 2;
+
+            int xe, ye;
+            double x, y;
+            double step = 0.1;
+
+            Graphics G = pictureBox1.CreateGraphics();
+            G.Clear(Color.White);
+
+            Pen myPen = new Pen(Color.Silver);
+
+            G.DrawLine(myPen, 10, yc, 2 * xc - 10, yc);
+            G.DrawLine(myPen, xc, 10, xc, 2 * yc - 10);
+
+            myPen = new Pen(Color.Black);
+
+            x = -100;
+
+            while (x < 100)
+            {
+                try
+                {
+                    y = 10 * x;
+
+                    xe = (int)(xc + m * x);
+                    ye = (int)(yc - m * y);
+
+                    G.DrawEllipse(myPen, xe, ye, 1, 1);
+                }
+                catch { }
+
+                x += step;
+            }
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            double m = 5;
+            int xc = pictureBox1.Width / 2;
+            int yc = pictureBox1.Height / 2;
+
+            int xe, ye;
+            double x, y;
+            double step = 0.1;
+
+            Graphics G = pictureBox1.CreateGraphics();
+            G.Clear(Color.White);
+
+            Pen myPen = new Pen(Color.Silver);
+            G.DrawLine(myPen, 10, yc, 2 * xc - 10, yc);
+            G.DrawLine(myPen, xc, 10, xc, 2 * yc - 10);
+
+            myPen = new Pen(Color.Black);
+
+            x = -100;
+
+            while (x < 100)
+            {
+                try
+                {
+                    y = x;
+
+                    xe = (int)(xc + m * x);
+                    ye = (int)(yc - m * y);
+
+                    G.DrawEllipse(myPen, xe, ye, 1, 1);
+                }
+                catch { }
+
+                x += step;
+            }
+        }
     }
 }
